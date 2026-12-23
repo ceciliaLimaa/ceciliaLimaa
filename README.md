@@ -27,9 +27,17 @@ Qualidade de software, automação e inteligência artificial para transformar i
 
 ## Sobre Ana Cecília
 
-Sou **Analista de Testes / QA**, licenciada em Computação pela UPE, com experiência em aplicações web, mobile, APIs e sistemas corporativos. Meu foco é conectar **qualidade de software, automação, inteligência artificial e inovação** para tornar a validação de produtos mais eficiente.
+Meu trabalho é investigar como um produto pode falhar e ajudar o time a entregar uma experiência mais confiável para quem o utiliza.
 
-Trabalho com análise de requisitos, planejamento e execução de testes, documentação de defeitos e validação de regras de negócio. Gosto de entender o contexto do produto, antecipar riscos e colaborar com desenvolvimento, produto e negócio para melhorar a experiência de quem está do outro lado da tela.
+Sou licenciada em Computação pela UPE e tenho experiência em qualidade de software em sistemas corporativos, aplicações web e mobile, atuando desde a análise de requisitos até a validação das entregas.
+
+Na prática, transformo regras de negócio em cenários de teste, investigo inconsistências e documento defeitos com evidências que facilitam sua resolução. Minha experiência inclui testes funcionais, exploratórios, de regressão e de API, utilizando ferramentas como Postman, SQL, Jira e Git.
+
+Você pode contar comigo para questionar requisitos, dar visibilidade aos riscos e colaborar com desenvolvimento e produto na construção de soluções com mais qualidade. Também trago experiência em comunidades de tecnologia e organização de eventos, que fortalece minha comunicação e colaboração entre diferentes perfis.
+
+Estou ampliando minha atuação em automação de testes e inteligência artificial aplicada ao QA, com estudos e projetos práticos. Neste GitHub, compartilho meu raciocínio de testes, minhas soluções e minha evolução técnica.
+
+Conectar ideias, transformar caminhos.
 
 ## GitHub em números
 
