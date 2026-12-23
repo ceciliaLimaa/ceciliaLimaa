@@ -1,305 +1,274 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=190&section=header&text=Ana%20Cec%C3%ADlia%20Lima%20Alexandre&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marca-ana-cecilia-escura.png" />
+  <img src="./assets/marca-ana-cecilia.png" alt="Marca Ana Cecília Lima: borboleta geométrica AC em rosa, lavanda e azul acinzentado." width="230" />
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=QA+Analyst+%7C+Analista+de+Testes+%7C+Quality+Assurance;API+Testing+%7C+SQL+%7C+E2E+%7C+Documenta%C3%A7%C3%A3o;Evoluindo+em+Automa%C3%A7%C3%A3o+com+Cypress+e+Playwright;Qualidade+com+olhar+anal%C3%ADtico%2C+humano+e+estrat%C3%A9gico" />
+# Ana Cecília Lima
 
-</div>
+**QUALITY ASSURANCE · AUTOMAÇÃO · IA E AGENTES DE IA · INOVAÇÃO**
 
-<table>
-<tr>
-<td width="100%">
+### Conectar ideias, transformar caminhos.
 
-## 🔍💻 Sobre mim
+Qualidade de software, automação e inteligência artificial para transformar ideias em soluções digitais confiáveis.
 
-Sou **Analista de Testes / QA**, com experiência em qualidade de software atuando em aplicações **web, mobile, APIs e sistemas corporativos**.
 
-Tenho experiência com **testes funcionais, regressivos, exploratórios, de integração, end-to-end, UAT, testes de API, cross-browser, acessibilidade e usabilidade**, além de análise de requisitos, validação de regras de negócio, documentação de bugs e registro de evidências.
 
-Atuo com uma visão de qualidade que começa antes da execução dos testes: busco entender o requisito, identificar riscos, definir cenários relevantes e colaborar com desenvolvimento, produto e negócio para prevenir falhas e melhorar a experiência do usuário.
-
-Atualmente estou ampliando meus conhecimentos em **automação com Cypress, Playwright, JavaScript, CI/CD e aplicações de IA em Quality Assurance**.
-
----
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/qa-ana-cecilia-lima/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:anacecilialima.ale@gmail.com">
-<img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎯 Cargo alvo
-
-<div align="center">
-
-![QA Analyst](https://img.shields.io/badge/QA_Analyst-1E293B?style=for-the-badge)
-![Analista de QA Pleno](https://img.shields.io/badge/Analista_de_QA_Pleno-2563EB?style=for-the-badge)
-![Analista de Testes](https://img.shields.io/badge/Analista_de_Testes-0F766E?style=for-the-badge)
-![Quality Assurance](https://img.shields.io/badge/Quality_Assurance-9333EA?style=for-the-badge)
-
-</div>
-
----
-
-## 🛠️ Stack de Qualidade
-
-<div align="center">
-
-### 🧪 Testes
-
-![Functional Testing](https://img.shields.io/badge/Functional_Testing-1D4ED8?style=for-the-badge)
-![Regression Testing](https://img.shields.io/badge/Regression_Testing-7C3AED?style=for-the-badge)
-![Exploratory Testing](https://img.shields.io/badge/Exploratory_Testing-047857?style=for-the-badge)
-![E2E Testing](https://img.shields.io/badge/E2E_Testing-0369A1?style=for-the-badge)
-![API Testing](https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Integration Testing](https://img.shields.io/badge/Integration_Testing-334155?style=for-the-badge)
-![UAT](https://img.shields.io/badge/UAT-0F766E?style=for-the-badge)
-![Accessibility](https://img.shields.io/badge/Accessibility_Testing-6D28D9?style=for-the-badge)
-![Cross Browser](https://img.shields.io/badge/Cross--Browser_Testing-0284C7?style=for-the-badge)
-![Usability](https://img.shields.io/badge/Usability_Testing-7C3AED?style=for-the-badge)
-
-### 🔌 API & Dados
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-0F172A?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge)
-
-### 🧰 Ferramentas
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![BrowserStack](https://img.shields.io/badge/BrowserStack-F7B93E?style=for-the-badge&logo=browserstack&logoColor=black)
-![axe DevTools](https://img.shields.io/badge/axe_DevTools-6D28D9?style=for-the-badge)
-![PageSpeed](https://img.shields.io/badge/PageSpeed_Insights-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
-
-### 🔄 Processos & Qualidade
-
-![Scrum](https://img.shields.io/badge/Scrum-2563EB?style=for-the-badge)
-![Kanban](https://img.shields.io/badge/Kanban-0F766E?style=for-the-badge)
-![Shift Left](https://img.shields.io/badge/Shift--Left-7C3AED?style=for-the-badge)
-![Test Cases](https://img.shields.io/badge/Test_Cases-334155?style=for-the-badge)
-![Requirements](https://img.shields.io/badge/Requirements_Validation-0369A1?style=for-the-badge)
-![UX UI](https://img.shields.io/badge/UX%2FUI_Validation-9333EA?style=for-the-badge)
-![WCAG](https://img.shields.io/badge/WCAG-005A9C?style=for-the-badge)
-
-### 🤖 Automação em evolução
-
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2563EB?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![QA + IA](https://img.shields.io/badge/QA_%2B_IA-9333EA?style=for-the-badge)
-
-<sub>📚 Tecnologias atualmente em desenvolvimento por meio de estudos e projetos práticos.</sub>
-
-</div>
-
----
-
-<h2 align="center">🚀 Projetos em Destaque</h2>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=D6B56D&center=true&vCenter=true&width=850&lines=Projetos+que+demonstram+minha+forma+de+pensar+como+QA;Testes+de+API+%7C+Documenta%C3%A7%C3%A3o+%7C+Evid%C3%AAncias+%7C+An%C3%A1lise+de+Riscos;Qualidade+com+foco+em+produto%2C+usu%C3%A1rio+e+resultado" />
-
-</div>
-
-<br>
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-<h3>🎭 Desafio QA - API de Piadas</h3>
-
-<p>
-Projeto de Quality Assurance focado na validação da API <b>Official Joke</b>, utilizando Postman para testes funcionais, validação de contratos, execução em massa e análise de desempenho.
+<p align="center">
+  <a href="https://www.linkedin.com/in/qa-ana-cecilia-lima/"><img src="https://img.shields.io/badge/LinkedIn-Vamos_conectar-627D95?style=for-the-badge" alt="LinkedIn · Vamos conectar" /></a>
+  <!-- Substitua #meu-site pelo endereço do seu site quando estiver pronto. -->
+  <a href="#meu-site"><img src="https://img.shields.io/badge/Meu_site-EA4095?style=for-the-badge" alt="Meu site" /></a>
 </p>
 
-<b>Competências:</b>
+</div>
 
+---
+
+## Sobre Ana Cecília
+
+Sou **Analista de Testes / QA**, licenciada em Computação pela UPE, com experiência em aplicações web, mobile, APIs e sistemas corporativos. Meu foco é conectar **qualidade de software, automação, inteligência artificial e inovação** para tornar a validação de produtos mais eficiente.
+
+Trabalho com análise de requisitos, planejamento e execução de testes, documentação de defeitos e validação de regras de negócio. Gosto de entender o contexto do produto, antecipar riscos e colaborar com desenvolvimento, produto e negócio para melhorar a experiência de quem está do outro lado da tela.
+
+## GitHub em números
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ceciliaLimaa&amp;show_icons=true&amp;bg_color=20212A&amp;title_color=EA4095&amp;text_color=E6EDF3&amp;icon_color=A89BC2&amp;border_color=627D95&amp;locale=pt-br&amp;custom_title=Ana+Cec%C3%ADlia+%C2%B7+GitHub&amp;hide_rank=false&amp;disable_animations=true&amp;card_width=495&amp;rank_icon=github" alt="Estatísticas do GitHub de Ana Cecília" width="57%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ceciliaLimaa&amp;layout=compact&amp;bg_color=20212A&amp;title_color=EA4095&amp;text_color=E6EDF3&amp;border_color=627D95&amp;locale=pt-br&amp;langs_count=6&amp;card_width=360&amp;disable_animations=true" alt="Linguagens nos repositórios de Ana Cecília" width="41%" />
+</p>
+
+## Contato
+
+<p>
+  <a href="https://www.linkedin.com/in/qa-ana-cecilia-lima/" title="LinkedIn de Ana Cecília"><img src="./assets/icons/linkedin.png" alt="LinkedIn" width="44" /></a>&nbsp;&nbsp;
+  <a href="mailto:anacecilialima.ale@gmail.com" title="Enviar e-mail para anacecilialima.ale@gmail.com"><img src="./assets/icons/email.png" alt="E-mail: anacecilialima.ale@gmail.com" width="44" /></a>&nbsp;&nbsp;
+  <a href="tel:+5587981736272" title="Ligar para (87) 98173-6272"><img src="./assets/icons/phone.png" alt="Telefone: (87) 98173-6272" width="44" /></a>&nbsp;&nbsp;
+  <!-- Troque #meu-site pela URL do seu site quando estiver disponível. -->
+  <a href="#meu-site" title="Meu site — link em breve"><img src="./assets/icons/website.png" alt="Meu site" width="44" /></a>
+</p>
+
+<a id="meu-site"></a>
+<sub>Meu site: link em breve.</sub>
+
+---
+
+## Stack de Qualidade
+
+### Tipos de teste
+
+<div align="center">
+
+![Testes funcionais](https://img.shields.io/badge/Testes%20funcionais-627D95?style=for-the-badge)
+![Testes de regressão](https://img.shields.io/badge/Testes%20de%20regress%C3%A3o-A89BC2?style=for-the-badge)
+![Testes exploratórios](https://img.shields.io/badge/Testes%20explorat%C3%B3rios-EA4095?style=for-the-badge)
+![Testes ponta a ponta (E2E)](https://img.shields.io/badge/Testes%20ponta%20a%20ponta%20%28E2E%29-627D95?style=for-the-badge)
+![Testes de API](https://img.shields.io/badge/Testes%20de%20API-A89BC2?style=for-the-badge)
+![Testes de integração](https://img.shields.io/badge/Testes%20de%20integra%C3%A7%C3%A3o-EA4095?style=for-the-badge)
+![Testes de aceitação do usuário (UAT)](https://img.shields.io/badge/Testes%20de%20aceita%C3%A7%C3%A3o%20do%20usu%C3%A1rio%20%28UAT%29-627D95?style=for-the-badge)
+![Testes de acessibilidade](https://img.shields.io/badge/Testes%20de%20acessibilidade-A89BC2?style=for-the-badge)
+![Testes entre navegadores](https://img.shields.io/badge/Testes%20entre%20navegadores-EA4095?style=for-the-badge)
+![Testes de usabilidade](https://img.shields.io/badge/Testes%20de%20usabilidade-627D95?style=for-the-badge)
+
+</div>
+
+<table>
+<thead><tr>
+<th align="center" width="150">AUTOMAÇÃO</th>
+<th align="center" width="150">API E DADOS</th>
+<th align="center" width="150">FERRAMENTAS</th>
+<th align="center" width="150">IA / AGENTES</th>
+<th align="center" width="150">INOVAÇÃO</th>
+</tr></thead>
+<tbody>
+<tr>
+<td align="center"><img src="./assets/icons/cypress.png" alt="Cypress" width="42" /><br /><sub>Cypress</sub></td>
+<td align="center"><img src="./assets/icons/postman.png" alt="Postman" width="42" /><br /><sub>Postman</sub></td>
+<td align="center"><img src="./assets/icons/jira.png" alt="Jira" width="42" /><br /><sub>Jira</sub></td>
+<td align="center"><img src="./assets/icons/ia.png" alt="ChatGPT" width="42" /><br /><sub>ChatGPT</sub></td>
+<td align="center"><img src="./assets/icons/figma.png" alt="Figma" width="42" /><br /><sub>Figma</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/icons/playwright.png" alt="Playwright" width="42" /><br /><sub>Playwright</sub></td>
+<td align="center"><img src="./assets/icons/swagger.png" alt="Swagger" width="42" /><br /><sub>Swagger</sub></td>
+<td align="center"><img src="./assets/icons/git.png" alt="Git" width="42" /><br /><sub>Git</sub></td>
+<td align="center"><img src="./assets/icons/codex.png" alt="Codex" width="42" /><br /><sub>Codex</sub></td>
+<td align="center"><img src="./assets/icons/innovation.png" alt="Inovação" width="42" /><br /><sub>Inovação</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/icons/javascript.png" alt="JavaScript" width="42" /><br /><sub>JavaScript</sub></td>
+<td align="center"><img src="./assets/icons/api.png" alt="REST API" width="42" /><br /><sub>REST API</sub></td>
+<td align="center"><img src="./assets/icons/github.png" alt="GitHub" width="42" /><br /><sub>GitHub</sub></td>
+<td align="center"><img src="./assets/icons/claudecode.png" alt="Claude Code" width="42" /><br /><sub>Claude Code</sub></td>
+<td align="center"><img src="./assets/icons/ideation.png" alt="Ideação" width="42" /><br /><sub>Ideação</sub></td>
+</tr>
+<tr>
+<td></td>
+<td align="center"><img src="./assets/icons/sql.png" alt="SQL" width="42" /><br /><sub>SQL</sub></td>
+<td align="center"><img src="./assets/icons/bitbucket.png" alt="Bitbucket" width="42" /><br /><sub>Bitbucket</sub></td>
+<td align="center"><img src="./assets/icons/gemini.png" alt="Gemini" width="42" /><br /><sub>Gemini</sub></td>
+<td align="center"><img src="./assets/icons/solutions.png" alt="Resolução de problemas" width="42" /><br /><sub>Resolução de problemas</sub></td>
+</tr>
+<tr>
+<td></td>
+<td align="center"><img src="./assets/icons/dbeaver.png" alt="DBeaver" width="42" /><br /><sub>DBeaver</sub></td>
+<td align="center"><img src="./assets/icons/docker.png" alt="Docker" width="42" /><br /><sub>Docker</sub></td>
+<td align="center"><img src="./assets/icons/claude.png" alt="Claude" width="42" /><br /><sub>Claude</sub></td>
+<td align="center"><img src="./assets/icons/design-thinking.png" alt="Design Thinking" width="42" /><br /><sub>Design Thinking</sub></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td align="center"><img src="./assets/icons/browserstack.png" alt="BrowserStack" width="42" /><br /><sub>BrowserStack</sub></td>
+<td align="center"><img src="./assets/icons/prompts.png" alt="Engenharia de prompts" width="42" /><br /><sub>Engenharia de prompts</sub></td>
+<td align="center"><img src="./assets/icons/empathy-map.png" alt="Mapa de empatia" width="42" /><br /><sub>Mapa de empatia</sub></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td align="center"><img src="./assets/icons/agents.png" alt="Agentes de IA" width="42" /><br /><sub>Agentes de IA</sub></td>
+<td align="center"><img src="./assets/icons/open-innovation.png" alt="Inovação aberta" width="42" /><br /><sub>Inovação aberta</sub></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td align="center"><img src="./assets/icons/business-canvas.png" alt="Business Model Canvas" width="42" /><br /><sub>Business Model Canvas</sub></td>
+</tr>
+</tbody>
+</table>
+
+## Projetos em destaque
+
+<table>
+<tbody>
+<tr>
+<td width="50%" valign="top">
+<h3>API de Piadas</h3>
+<p>Validação da API Official Joke com Postman, com foco em contratos, campos, tipos de dados e consistência das respostas.</p>
+<p><strong>Competências</strong></p>
 <ul>
 <li>Testes de API REST</li>
 <li>Validação de campos e contratos</li>
-<li>Testes funcionais</li>
-<li>Validação de dados</li>
-<li>Testes de performance</li>
-<li>Análise de riscos</li>
-<li>Documentação de testes</li>
-<li>Análise de resultados</li>
+<li>Testes funcionais e validação de dados</li>
+<li>Análise de riscos e documentação de testes</li>
 </ul>
-
-<b>Destaques:</b>
-
+<p><strong>Destaques</strong></p>
 <ul>
-<li>✅ 100 requisições executadas</li>
-<li>✅ Validação de unicidade dos IDs</li>
-<li>✅ Verificação de contratos e tipos de dados</li>
-<li>✅ Simulação de 10 usuários virtuais simultâneos</li>
-<li>✅ Identificação de riscos e oportunidades de melhoria</li>
-<li>✅ Relatório de performance e análise dos resultados</li>
+<li>100 requisições executadas</li>
+<li>Verificação da unicidade dos IDs</li>
+<li>Relatório de resultados e oportunidades de melhoria</li>
 </ul>
-
-<p align="center">
-<a href="https://github.com/ceciliaLimaa/API-Piadas">
-<img src="https://img.shields.io/badge/Ver_Projeto-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
+<p align="center"><a href="https://github.com/ceciliaLimaa/API-Piadas"><img src="https://img.shields.io/badge/Ver_projeto-627D95?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto: API de Piadas" /></a></p>
 </td>
-
 <td width="50%" valign="top">
-
-<h3>📝 Desafio QA - Documentação e Casos de Teste</h3>
-
-<p>
-Projeto focado em análise de problemas, elaboração de cenários de teste e construção de estratégias para melhoria contínua da qualidade de software.
-</p>
-
-<b>Competências:</b>
-
+<h3>Documentação e Casos de Teste</h3>
+<p>Análise de problemas, elaboração de cenários de teste e propostas de melhoria para regras de validação e experiência do usuário.</p>
+<p><strong>Competências</strong></p>
 <ul>
 <li>Documentação de defeitos</li>
 <li>Criação de casos de teste</li>
 <li>Testes positivos, negativos e de borda</li>
-<li>Análise de requisitos</li>
-<li>Análise de riscos</li>
-<li>Planejamento da qualidade</li>
-<li>Melhoria contínua</li>
+<li>Análise de requisitos e riscos</li>
 </ul>
-
-<b>Destaques:</b>
-
+<p><strong>Destaques</strong></p>
 <ul>
-<li>✅ Documentação completa de problema de cadastro</li>
-<li>✅ Proposta de melhorias de UX e validação</li>
-<li>✅ 26 cenários de teste elaborados</li>
-<li>✅ Cobertura de casos positivos, negativos e de borda</li>
-<li>✅ Plano estratégico para redução de bugs em produção</li>
-<li>✅ Foco em qualidade desde a definição dos requisitos</li>
+<li>26 cenários de teste elaborados</li>
+<li>Cobertura de casos positivos, negativos e de borda</li>
+<li>Propostas de melhoria de UX e validação</li>
 </ul>
-
-<p align="center">
-<a href="https://github.com/ceciliaLimaa/Caso-de-Teste">
-<img src="https://img.shields.io/badge/Ver_Projeto-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
+<p align="center"><a href="https://github.com/ceciliaLimaa/Caso-de-Teste"><img src="https://img.shields.io/badge/Ver_projeto-627D95?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto: Documentação e Casos de Teste" /></a></p>
 </td>
 </tr>
-
 <tr>
-
 <td width="50%" valign="top">
-
-<h3>📊 Desafio QA - Dashboard de Vendas</h3>
-
-<p>
-Projeto de análise funcional e validação de um dashboard de vendas, com foco em consistência de dados, regras de negócio, filtros, métricas e experiência do usuário.
-</p>
-
-<b>Competências:</b>
-
+<h3>Análise de Dashboard</h3>
+<p>Análise funcional de um dashboard de vendas, investigando filtros, métricas, cálculos e consistência entre cards, gráficos e tabelas.</p>
+<p><strong>Competências</strong></p>
 <ul>
-<li>Testes funcionais</li>
-<li>Análise de regras de negócio</li>
-<li>Validação de dashboards e KPIs</li>
-<li>Análise de dados</li>
-<li>Testes exploratórios</li>
-<li>Documentação de bugs</li>
-<li>Análise de riscos</li>
-<li>UX e usabilidade</li>
+<li>Testes funcionais e exploratórios</li>
+<li>Validação de regras de negócio e dados</li>
+<li>Análise de métricas e KPIs</li>
+<li>Documentação de bugs e usabilidade</li>
 </ul>
-
-<b>Destaques:</b>
-
+<p><strong>Destaques</strong></p>
 <ul>
-<li>✅ 12 bugs identificados e documentados</li>
-<li>✅ Inconsistências críticas em métricas e filtros detectadas</li>
-<li>✅ Validação de cálculos de receita, pedidos e ticket médio</li>
-<li>✅ Análise de consistência entre cards, gráficos e tabelas</li>
-<li>✅ Avaliação de usabilidade e experiência do usuário</li>
-<li>✅ Relatório completo com evidências, severidade e prioridade</li>
+<li>12 bugs identificados e documentados</li>
+<li>Validação de receita, pedidos e ticket médio</li>
+<li>Relatório com evidências, severidade e prioridade</li>
 </ul>
-
-<p align="center">
-<a href="https://github.com/ceciliaLimaa/Analise-de-dashboard">
-<img src="https://img.shields.io/badge/Ver_Projeto-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
+<p align="center"><a href="https://github.com/ceciliaLimaa/Analise-de-dashboard"><img src="https://img.shields.io/badge/Ver_projeto-627D95?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto: Análise de Dashboard" /></a></p>
 </td>
-
 <td width="50%" valign="top">
-
-<h3>🎬 DSMovie - Desenvolvimento Backend API REST</h3>
-
-<p>
-Backend de uma aplicação de avaliação de filmes desenvolvido durante a Semana Spring React da DevSuperior, utilizando API REST e persistência em banco de dados relacional.
-</p>
-
-<b>Competências:</b>
-
+<h3>Verzel Store</h3>
+<p>Projeto de QA com testes manuais, testes de API e Playwright, reunindo validação funcional e prática de automação em uma aplicação de loja.</p>
+<p><strong>Competências</strong></p>
 <ul>
-<li>Java 17 + Spring Boot 2.6.3</li>
-<li>Spring Data JPA + Hibernate</li>
-<li>Spring Security</li>
-<li>PostgreSQL / H2</li>
-<li>Maven</li>
+<li>Testes manuais</li>
+<li>Testes de API</li>
+<li>Automação com Playwright</li>
+<li>Validação funcional</li>
 </ul>
-
-<b>Destaques:</b>
-
+<p><strong>Destaques</strong></p>
 <ul>
-<li>✅ API REST para listagem e avaliação de filmes</li>
-<li>✅ Sistema de pontuação por usuário</li>
-<li>✅ Perfis de ambiente: dev, test e prod</li>
-<li>✅ Banco de dados com seed de 28 filmes</li>
-<li>✅ Configuração com Spring Security</li>
-<li>✅ Configuração para PostgreSQL</li>
+<li>Combinação de testes manuais, API e automação</li>
+<li>Organização das validações em um projeto de QA</li>
+<li>Código e documentação disponíveis no repositório</li>
 </ul>
-
-<p align="center">
-<a href="https://github.com/ceciliaLimaa/dsmovie">
-<img src="https://img.shields.io/badge/Ver_Projeto-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
+<p align="center"><a href="https://github.com/ceciliaLimaa/VerzelStore-QA"><img src="https://img.shields.io/badge/Ver_projeto-627D95?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto: Verzel Store" /></a></p>
 </td>
 </tr>
+</tbody>
 </table>
+
+
+
+### Processos e Qualidade
+
+![Scrum](https://img.shields.io/badge/Scrum-627D95?style=for-the-badge)
+![Kanban](https://img.shields.io/badge/Kanban-A89BC2?style=for-the-badge)
+![Shift-left](https://img.shields.io/badge/Shift--left-EA4095?style=for-the-badge)
+![Test Cases](https://img.shields.io/badge/Test%20Cases-627D95?style=for-the-badge)
+![Requirements Validation](https://img.shields.io/badge/Requirements%20Validation-A89BC2?style=for-the-badge)
+![UX/UI Validation](https://img.shields.io/badge/UX%2FUI%20Validation-EA4095?style=for-the-badge)
+![WCAG](https://img.shields.io/badge/WCAG-627D95?style=for-the-badge)
+
+### Acessibilidade e performance
+
+![axe DevTools](https://img.shields.io/badge/axe_DevTools-627D95?style=for-the-badge)
+![PageSpeed Insights](https://img.shields.io/badge/PageSpeed_Insights-A89BC2?style=for-the-badge)
+
+## Competências em QA
+
+Testes funcionais, regressivos, exploratórios, integração, E2E, aceitação e cross-browser. Análise de requisitos, validação de regras de negócio, documentação de cenários e defeitos, evidências, usabilidade e acessibilidade.
+
+**Em breve: novos projetos de automação, IA e Agentes de IA no portfólio.**
+
+<details>
+<summary><strong>Outras experiências · desenvolvimento backend</strong></summary>
+
+### DSMovie
+
+API REST para avaliação de filmes, desenvolvida durante a Semana Spring React da DevSuperior. Projeto de aprendizado com Java, Spring Boot e persistência em banco relacional.
+
+[Conhecer o DSMovie →](https://github.com/ceciliaLimaa/dsmovie)
+
+</details>
+
+## Voluntariado · Sete Colinas
+
+Na **Comunidade Sete Colinas**, contribuo com a organização de eventos, iniciativas de tecnologia e conexões entre pessoas. Essa atuação reúne colaboração, comunicação e troca de conhecimento.
 
 ---
 
-## 🔍 Como eu trabalho como QA
+<div align="center">
 
-Minha abordagem de qualidade considera o fluxo desde o entendimento do requisito até a validação final da entrega.
+**Vamos conectar ideias?**
 
-```mermaid
-flowchart LR
-    A[Entendimento do requisito] --> B[Análise de riscos]
-    B --> C[Definição dos cenários]
-    C --> D[Execução dos testes]
-    D --> E[Registro de evidências]
-    E --> F[Reporte de bugs]
-    F --> G[Reteste]
-    G --> H[Validação da entrega]
+[Me encontre no LinkedIn](https://www.linkedin.com/in/qa-ana-cecilia-lima/) · [Meu site](#meu-site)
+
+<sub>Ana Cecília Lima · Garanhuns, Pernambuco</sub>
+
+</div>
