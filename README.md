@@ -53,7 +53,7 @@ Conectar ideias, transformar caminhos.
   <a href="mailto:anacecilialima.ale@gmail.com" title="Enviar e-mail para anacecilialima.ale@gmail.com"><img src="./assets/icons/email.png" alt="E-mail: anacecilialima.ale@gmail.com" width="44" /></a>&nbsp;&nbsp;
   <a href="tel:+5587981736272" title="Ligar para (87) 98173-6272"><img src="./assets/icons/phone.png" alt="Telefone: (87) 98173-6272" width="44" /></a>&nbsp;&nbsp;
   <!-- Troque #meu-site pela URL do seu site quando estiver disponível. -->
-  <a href="https://portifolio.anacecilialima-ale.workers.dev/" title="Meu site — link em breve"><img src="./assets/icons/website.png" alt="Meu site" width="44" /></a>
+  <a href="https://portifolio.anacecilialima-ale.workers.dev/" title="Meu Site"><img src="./assets/icons/website.png" alt="Meu site" width="44" /></a>
 </p>
 
 <a id="meu-site"></a>
