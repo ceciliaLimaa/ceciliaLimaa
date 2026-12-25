@@ -17,8 +17,7 @@ Qualidade de software, automação e inteligência artificial para transformar i
 
 <p align="center">
   <a href="https://www.linkedin.com/in/qa-ana-cecilia-lima/"><img src="https://img.shields.io/badge/LinkedIn-Vamos_conectar-627D95?style=for-the-badge" alt="LinkedIn · Vamos conectar" /></a>
-  <!-- Substitua #meu-site pelo endereço do seu site quando estiver pronto. -->
-  <a href="#meu-site"><img src="https://img.shields.io/badge/Meu_site-EA4095?style=for-the-badge" alt="Meu site" /></a>
+  <a href="https://portifolio.anacecilialima-ale.workers.dev/"><img src="https://img.shields.io/badge/Meu_site-EA4095?style=for-the-badge" alt="Meu site" /></a>
 </p>
 
 </div>
