@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="132" viewBox="0 0 520 132" role="img" aria-label="DSMovie">
+<title>DSMovie</title><desc>API de avaliação de filmes com Java, Spring Boot e banco de dados relacional.</desc>
+<rect x="1" y="1" width="518" height="130" rx="8" fill="#171923" stroke="#7F8191" />
+<rect x="18" y="38" width="54" height="54" rx="10" fill="#43334F" />
+<g transform="translate(27 47) scale(.75)" fill="none" stroke="#E9D7F5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="18" width="39" height="27" rx="3" /><path d="M5 18L2 7 40 1l3 12zM12 5l8 10M26 3l8 10M5 26h39" /></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="89" y="30" fill="#F46DAF" font-size="16" font-weight="700">DSMovie</text>
+<text x="89" y="52" fill="#E6EDF3" font-size="12.5">API de avaliação de filmes com Java,</text><text x="89" y="68" fill="#E6EDF3" font-size="12.5">Spring Boot e banco de dados</text><text x="89" y="84" fill="#E6EDF3" font-size="12.5">relacional.</text>
+<rect x="411" y="53" width="94" height="28" rx="5" fill="#11131C" stroke="#EA4095" />
+<text x="421" y="71" fill="#F58BBD" font-size="11">Ver projeto</text><path d="M489 61h7v7M496 61l-8 8M487 64h-3v9h9v-3" fill="none" stroke="#F58BBD" stroke-width="1.2" /></g></svg>
